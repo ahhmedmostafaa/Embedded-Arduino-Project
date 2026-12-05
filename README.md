@@ -1,5 +1,9 @@
 # Smart Door — Arduino Embedded System with WiFi Control
 
+<p align="center">
+  <img src="smart-door.svg" alt="Smart Door animated demo: automatic sensor mode and WiFi phone control" width="100%">
+</p>
+
 An automated smart door system combining ultrasonic proximity sensing, servo-driven door control, an LCD status display, and remote WiFi control via an ESP8266 module.
 
 ## Features
